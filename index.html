@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Animated Red Heart</title>
+
+    <style>
+        /* إعادة تعيين الإعدادات الافتراضية */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* تنسيق الخلفية بشكل احترافي ناعم */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* خلفية متدرجة داكنة وفخمة تميل للاحمرار الداكن جداً */
+            background: radial-gradient(circle, #1a0505 0%, #0a0202 100%);
+            overflow: hidden;
+        }
+
+        /* حاوية القلب لضمان الثبات والمركزية أثناء النبض */
+        .heart-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            animation: beat 1.2s infinite ease-in-out;
+        }
+
+        /* تصميم شكل القلب الأساسي باللون الأحمر */
+        .heart {
+            width: 100%;
+            height: 100%;
+            background: #ff0033; /* اللون الأحمر الفاقع والواضح */
+            position: absolute;
+            transform: rotate(-45deg);
+            /* تأثير إضاءة (توهج) ناعم باللون الأحمر */
+            box-shadow: -5px 5px 30px rgba(255, 0, 51, 0.6);
+        }
+
+        /* إنشاء النصفين الدائريين للقلب */
+        .heart::before,
+        .heart::after {
+            content: "";
+            width: 100%;
+            height: 100%;
+            background: #ff0033; /* نفس درجة اللون الأحمر */
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        /* النصف العلوي الأيسr */
+        .heart::before {
+            top: -50%;
+            left: 0;
+        }
+
+        /* النصف العلوي الأيمن */
+        .heart::after {
+            left: 50%;
+            top: 0;
+        }
+
+        /* تأثير النبض الاحترافي مع توهج أحمر متناسق */
+        @keyframes beat {
+            0% {
+                transform: scale(1);
+                filter: drop-shadow(0 0 10px rgba(255, 0, 51, 0.6));
+            }
+            30% {
+                transform: scale(1.15);
+                filter: drop-shadow(0 0 25px rgba(255, 0, 51, 0.9));
+            }
+            60% {
+                transform: scale(1.05);
+                filter: drop-shadow(0 0 15px rgba(255, 0, 51, 0.7));
+            }
+            100% {
+                transform: scale(1);
+                filter: drop-shadow(0 0 10px rgba(255, 0, 51, 0.6));
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="heart-container">
+        <div class="heart"></div>
+    </div>
+
+</body>
+</html>
